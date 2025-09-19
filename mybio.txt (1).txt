@@ -1,1 +1,19 @@
-Hi, my name is Amandeep Kaur doing my associates in biology at CAPU. I love to read books and play cricket. Currently, I am reading series of Harry Potter. 
+Hi, my name is Amandeep Kaur doing my associates in biology at CAPU. I love to read books and play cricket. Currently, I am reading series of Harry Potter.
+
+When Bob clicks the GitHub link, his computer and GitHub’s computers talk to each other using the client–server system.
+
+1. Client: Bob’s computer (the browser) is the client.
+2. Server: GitHub’s computers are the server.
+
+Step by step what happens:
+1. Bob’s browser takes the link and finds the address of GitHub on the internet.
+2. The browser (client) sends a request to GitHub’s server asking for the repository page.
+3. GitHub’s server receives the request, gets the repository content, and prepares a reply.
+4. The server sends the content (page, files, text, images) back to Bob’s browser.
+5. Bob’s browser shows the page on his screen so he can see the repository.
+
+Summary:
+- Bob’s computer/browser = client
+- GitHub’s computers = server
+- The client asks for the page, and the server sends it back
+
